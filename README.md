@@ -12,9 +12,9 @@ Building Ethereum tools, clean web interfaces, and crypto market utilities.
 
 <!-- MARKER_START -->
 
-**BTC** $47,078 · **ETH** $1,439
+**BTC** $46,342 · **ETH** $1,413
 
-<sub>Updated 2026-12-08 04:05 UTC</sub>
+<sub>Updated 2026-12-08 16:23 UTC</sub>
 
 <!-- MARKER_END -->
 
